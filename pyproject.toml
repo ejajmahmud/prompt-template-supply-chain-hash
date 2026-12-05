@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-template-supply-chain-hash"
+version = "0.1.0"
+description = "Generates and verifies deterministic SHA-256 lockfiles for versioned prompt templates, system instructions, and few-shot JSON fixtures against drift"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+prompt-template-supply-chain-hash = "prompt_template_supply_chain_hash.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prompt_template_supply_chain_hash*"]
